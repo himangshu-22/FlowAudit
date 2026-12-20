@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.csv
+*.joblib
+*.pcap*
+runs/
+.env
+.streamlit/secrets.toml
+*_backup.py
+CV.txt
+*.zip
+*.pkl
